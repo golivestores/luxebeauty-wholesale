@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LuxeBeauty — Premium Wholesale Cosmetics</title>
+  <link rel="stylesheet" href="styles/common.css">
+  <link rel="stylesheet" href="styles/home.css">
+</head>
+<body>
+
+  <!-- ========== LOADER ========== -->
+  <div id="loader"></div>
+
+  <!-- ========== SVG SPRITE ========== -->
+  <svg style="display:none">
+    <symbol id="left-parenthesis" fill="none" viewBox="0 0 35 144">
+      <path fill="#202020" d="M34.36 0c-9.6 13.227-16.373 25.173-20.32 35.84C10.094 46.507 8.12 58.56 8.12 72c0 13.44 1.974 25.493 5.92 36.16 3.947 10.56 10.72 22.507 20.32 35.84h-8.64c-9.066-12.373-15.626-24.107-19.68-35.2C2.093 97.707.12 85.44.12 72c0-13.44 1.973-25.653 5.92-36.64C10.094 24.267 16.654 12.48 25.72 0h8.64Z"></path>
+    </symbol>
+    <symbol id="right-parenthesis" fill="none" viewBox="0 0 35 144">
+      <path fill="#202020" d="M8.72 0c9.067 12.48 15.573 24.267 19.52 35.36 4.053 10.987 6.08 23.2 6.08 36.64 0 13.44-2.027 25.707-6.08 36.8-3.947 11.093-10.453 22.827-19.52 35.2H.08c9.6-13.333 16.373-25.28 20.32-35.84 3.947-10.667 5.92-22.72 5.92-36.16 0-13.44-1.973-25.493-5.92-36.16C16.453 25.173 9.68 13.227.08 0h8.64Z"></path>
+    </symbol>
+    <symbol id="arrow" fill="inherit" viewBox="0 0 109 109">
+      <path fill="inherit" d="M.72 93.765 73.523 20.96H15.145V.596l78.913-.17 14.425 14.426v79.082H88.118l-.17-58.548-72.803 72.804L.72 93.765Z"></path>
+    </symbol>
+  </svg>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header">
+    <div class="menu-content">
+      <a href="index.html" class="logo-link" aria-label="LuxeBeauty Home">
+        Luxe<span class="logo-slash">/</span>Beauty
+      </a>
+      <nav class="header-nav">
+        <a href="#categories" class="nav-link">Categories</a>
+        <a href="#brands" class="nav-link">Brands</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========== MAIN ========== -->
+  <main>
+
+    <!-- ========== 1. HERO SLIDER ========== -->
+    <section class="heroHome" data-bg="dark">
+      <!-- Slide backgrounds (3 images, crossfade) -->
+      <div class="hero-slides">
+        <div class="hero-slide is-active" data-slide="0">
+          <img src="imgi_22_sc_glo483a_020226_hp_goat_takeover_4D-5-1366x1366.jpg" alt="New Collection">
+        </div>
+        <div class="hero-slide" data-slide="1">
+          <video muted loop playsinline preload="auto" src="r-1.mp4"></video>
+        </div>
+        <div class="hero-slide" data-slide="2">
+          <video muted loop playsinline preload="auto" src="r-2.mp4"></video>
+        </div>
+        <div class="hero-slides__overlay"></div>
+      </div>
+
+      <!-- Hero content overlay -->
+      <div class="hero-main">
+        <div class="hero-text">
+          <!-- Slide 0 text -->
+          <div class="hero-text__slide is-active" data-text="0">
+            <p class="hero-description">Spring 2026 Collection — Now Available</p>
+            <h2 class="hero-title">
+              <span class="line"><span class="line-inner">Premium</span></span>
+              <span class="line"><span class="line-inner"><span class="-slash">/</span>Beauty</span></span>
+            </h2>
+            <a href="#contact" class="hero-cta">Partner With Us</a>
+          </div>
+          <!-- Slide 1 text -->
+          <div class="hero-text__slide" data-text="1">
+            <p class="hero-description">Exclusive Wholesale Offer</p>
+            <h2 class="hero-title">
+              <span class="line"><span class="line-inner">5% Off</span></span>
+              <span class="line"><span class="line-inner"><span class="-slash">/</span>First Order</span></span>
+            </h2>
+            <a href="#contact" class="hero-cta">Register Now</a>
+          </div>
+          <!-- Slide 2 text -->
+          <div class="hero-text__slide" data-text="2">
+            <p class="hero-description">Moscow Warehouse — 3-5 Day Delivery</p>
+            <h2 class="hero-title">
+              <span class="line"><span class="line-inner">Dior</span></span>
+              <span class="line"><span class="line-inner"><span class="-slash">/</span>Rouge</span></span>
+            </h2>
+            <a href="#categories" class="hero-cta">View Catalog</a>
+          </div>
+        </div>
+
+        <!-- Right: inventory panel (vertically centered) -->
+        <div class="hero-panel">
+          <div class="aside-stats">
+            <h3 class="stats-title">Inventory Status</h3>
+            <ul class="stats-list">
+              <li class="stats-item"><span class="stats-index">01</span><span class="stats-name">Lancôme</span><div class="dot"></div></li>
+              <li class="stats-item"><span class="stats-index">02</span><span class="stats-name">Estée Lauder</span><div class="dot"></div></li>
+              <li class="stats-item"><span class="stats-index">03</span><span class="stats-name">Dior</span><div class="dot"></div></li>
+              <li class="stats-item"><span class="stats-index">04</span><span class="stats-name">Gucci</span><div class="dot"></div></li>
+              <li class="stats-item"><span class="stats-index">05</span><span class="stats-name">Chanel</span><div class="dot"></div></li>
+              <li class="stats-item"><span class="stats-index">06</span><span class="stats-name">Armani</span><div class="dot"></div></li>
+              <li class="stats-item"><span class="stats-index">07</span><span class="stats-name">YSL</span><div class="dot"></div></li>
+              <li class="stats-item"><span class="stats-index">08</span><span class="stats-name">Tom Ford</span><div class="dot"></div></li>
+            </ul>
+            <div class="stats-block">
+              <div class="graph-asset">
+                <div class="asset-sku">
+                  <div class="sku-item">LC-4829</div>
+                  <div class="sku-item">EL-7361</div>
+                  <div class="sku-item">DR-1054</div>
+                  <div class="sku-item">GC-8823</div>
+                  <div class="sku-item">CH-2917</div>
+                  <div class="sku-item">AR-6450</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide tabs (news bar) -->
+      <div class="hero-news">
+        <button class="news-item is-active" data-slide-btn="0" type="button">
+          <div class="news-item__lines">
+            <div class="news-item__line" data-line="x"></div>
+            <div class="news-item__line" data-line="x"></div>
+            <div class="news-item__line" data-line="y"></div>
+          </div>
+          <div class="news-item__progress"></div>
+          <h2 class="news-title">Lancôme Spring 2026 Collection Now In Stock</h2>
+          <p class="news-description">Full range of Advanced Génifique, La Vie Est Belle, and Absolue series available for immediate wholesale order</p>
+        </button>
+        <button class="news-item" data-slide-btn="1" type="button">
+          <div class="news-item__lines">
+            <div class="news-item__line" data-line="x"></div>
+            <div class="news-item__line" data-line="x"></div>
+            <div class="news-item__line" data-line="y"></div>
+          </div>
+          <div class="news-item__progress"></div>
+          <h2 class="news-title">New Clients: 5% Off Your First Order</h2>
+          <p class="news-description">Register as a wholesale partner and receive exclusive first-order discount on all premium brands</p>
+        </button>
+        <button class="news-item" data-slide-btn="2" type="button">
+          <div class="news-item__lines">
+            <div class="news-item__line" data-line="x"></div>
+            <div class="news-item__line" data-line="x"></div>
+            <div class="news-item__line" data-line="y"></div>
+          </div>
+          <div class="news-item__progress"></div>
+          <h2 class="news-title">Moscow Warehouse — 3-5 Day Delivery</h2>
+          <p class="news-description">Direct shipping from our Moscow distribution center to all regions across Russia</p>
+        </button>
+      </div>
+    </section>
+
+    <!-- ========== 2. BRAND MARQUEE ========== -->
+    <section class="brandMarquee" data-bg="dark" id="brands">
+      <div class="brandMarquee-lines">
+        <div class="brandMarquee-line brandMarquee-line--top"></div>
+        <div class="brandMarquee-line brandMarquee-line--bottom"></div>
+      </div>
+      <div class="marquee-track">
+        <div class="marquee-content">
+          LANCÔME · ESTÉE LAUDER · DIOR · GUCCI · CHANEL · ARMANI · YSL · TOM FORD · GIVENCHY · BULGARI ·
+        </div>
+        <div class="marquee-content" aria-hidden="true">
+          LANCÔME · ESTÉE LAUDER · DIOR · GUCCI · CHANEL · ARMANI · YSL · TOM FORD · GIVENCHY · BULGARI ·
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 3. PRODUCT CATEGORIES ========== -->
+    <section class="pullupSlider" id="categories">
+      <div class="content">
+        <div class="pullupSlider-header">
+          <h2 class="pullupSlider-title">Product Categories</h2>
+        </div>
+        <div class="pullupSlider-block">
+
+          <a class="pullupSlider-item" href="#">
+            <div class="pullupSlider-item__lines">
+              <div class="pullupSlider-item__line"></div>
+              <div class="pullupSlider-item__line"></div>
+              <div class="pullupSlider-item__line"></div>
+              <div class="pullupSlider-item__line"></div>
+            </div>
+            <div class="item-content">
+              <div class="item-icon">
+                <svg role="presentation" class="icon icon--default" fill="none" stroke="#202020" viewBox="0 0 120 120">
+                  <circle cx="60" cy="60" r="50" stroke-width="1"/><ellipse cx="60" cy="60" rx="50" ry="25" stroke-width="1"/><ellipse cx="60" cy="60" rx="50" ry="12" stroke-width="1"/><line x1="60" y1="10" x2="60" y2="110" stroke-width="1"/><line x1="10" y1="60" x2="110" y2="60" stroke-width="1"/>
+                </svg>
+                <img class="icon--hover" src="imgi_14_SC_GLO361A-tools_quizzes_seasonal_refresh-fragrance-skin_analysis.jpg" alt="Skincare" loading="lazy">
+              </div>
+              <h3 class="item-title">Skincare</h3>
+              <p class="item-description">Premium serums, moisturizers, eye creams, and sunscreen from the world's most trusted luxury brands.</p>
+              <span class="item-button">Explore</span>
+            </div>
+          </a>
+
+          <a class="pullupSlider-item" href="#">
+            <div class="pullupSlider-item__lines">
+              <div class="pullupSlider-item__line"></div>
+              <div class="pullupSlider-item__line"></div>
+              <div class="pullupSlider-item__line"></div>
+              <div class="pullupSlider-item__line"></div>
+            </div>
+            <div class="item-content">
+              <div class="item-icon">
+                <svg role="presentation" class="icon icon--default" fill="#202020" viewBox="0 0 120 120">
+                  <path d="M60 5v110M5 60h110M17.3 17.3l85.4 85.4M102.7 17.3L17.3 102.7" stroke="#202020" stroke-width="1" fill="none"/><circle cx="60" cy="60" r="3" fill="#202020"/>
+                </svg>
+                <img class="icon--hover" src="imgi_28_FL25_081025_3UP_ANR_REGIMEN_EYE_LIFT_SCULPT_ALL_GLOBAL_1080x1080.jpg" alt="Skincare Sets" loading="lazy">
+              </div>
+              <h3 class="item-title">Skincare Sets</h3>
+              <p class="item-description">Curated gift sets and holiday editions. Perfect for retail display and seasonal promotions.</p>
+              <span class="item-button">Explore</span>
+            </div>
+          </a>
+
+          <a class="pullupSlider-item" href="#">
+            <div class="pullupSlider-item__lines">
+              <div class="pullupSlider-item__line"></div>
+              <div class="pullupSlider-item__line"></div>
+              <div class="pullupSlider-item__line"></div>
+              <div class="pullupSlider-item__line"></div>
+            </div>
+            <div class="item-content">
+              <div class="item-icon">
+                <svg role="presentation" class="icon icon--default" fill="none" stroke="#202020" viewBox="0 0 120 120">
+                  <polygon points="60,10 110,60 60,110 10,60" stroke-width="1"/><polygon points="60,30 90,60 60,90 30,60" stroke-width="1"/><line x1="60" y1="10" x2="60" y2="110" stroke-width="1"/><line x1="10" y1="60" x2="110" y2="60" stroke-width="1"/>
+                </svg>
+                <img class="icon--hover" src="imgi_37_1498143_A25M208_RD_MOOD_CHINE-ASPAC_THE_LUCK_LIPSTICK_QUATUOR_GAMME_2400x3000.jpg" alt="Lipstick & Lip Gloss" loading="lazy">
+              </div>
+              <h3 class="item-title">Lipstick &amp; Lip Gloss</h3>
+              <p class="item-description">Classic shades and limited editions from Dior, Chanel, YSL, and Armani. Always in stock.</p>
+              <span class="item-button">Explore</span>
+            </div>
+          </a>
+
+          <a class="pullupSlider-item" href="#">
+            <div class="pullupSlider-item__lines">
+              <div class="pullupSlider-item__line"></div>
+              <div class="pullupSlider-item__line"></div>
+              <div class="pullupSlider-item__line"></div>
+              <div class="pullupSlider-item__line"></div>
+            </div>
+            <div class="item-content">
+              <div class="item-icon">
+                <svg role="presentation" class="icon icon--default" fill="none" stroke="#202020" viewBox="0 0 120 120">
+                  <circle cx="60" cy="60" r="50" stroke-width="1"/><circle cx="60" cy="60" r="35" stroke-width="1"/><circle cx="60" cy="60" r="20" stroke-width="1"/><circle cx="60" cy="60" r="5" stroke-width="1"/>
+                </svg>
+                <img class="icon--hover" src="imgi_17_Esprits_BA_2400x3000px.jpg" alt="Fragrance" loading="lazy">
+              </div>
+              <h3 class="item-title">Fragrance</h3>
+              <p class="item-description">Men's, women's, and unisex fragrances from Gucci, Tom Ford, Givenchy, and Bulgari.</p>
+              <span class="item-button">Explore</span>
+            </div>
+          </a>
+
+          <a class="pullupSlider-item" href="#">
+            <div class="pullupSlider-item__lines">
+              <div class="pullupSlider-item__line"></div>
+              <div class="pullupSlider-item__line"></div>
+              <div class="pullupSlider-item__line"></div>
+              <div class="pullupSlider-item__line"></div>
+            </div>
+            <div class="item-content">
+              <div class="item-icon">
+                <svg role="presentation" class="icon icon--default" fill="none" stroke="#202020" viewBox="0 0 120 120">
+                  <polygon points="60,10 103,35 103,85 60,110 17,85 17,35" stroke-width="1"/><polygon points="60,30 83,42.5 83,77.5 60,90 37,77.5 37,42.5" stroke-width="1"/><line x1="60" y1="10" x2="60" y2="110" stroke-width="1"/><line x1="17" y1="35" x2="103" y2="85" stroke-width="1"/><line x1="103" y1="35" x2="17" y2="85" stroke-width="1"/>
+                </svg>
+                <img class="icon--hover" src="imgi_12_GLO515-US-Complexion_Hub-LP-mob-header-750x750.jpg" alt="Color Cosmetics" loading="lazy">
+              </div>
+              <h3 class="item-title">Color Cosmetics</h3>
+              <p class="item-description">Foundation, blush, eyeshadow palettes, and more. Full range of premium color cosmetics.</p>
+              <span class="item-button">Explore</span>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 3.5 BEST SELLERS ========== -->
+    <section class="bestSellers" data-bg="dark">
+      <div class="content">
+        <div class="bestSellers-header">
+          <h2 class="bestSellers-title">Best Sellers</h2>
+          <p class="bestSellers-subtitle">Our most ordered products this quarter</p>
+        </div>
+      </div>
+      <div class="bestSellers-track">
+        <div class="bestSellers-card">
+          <div class="bestSellers-card__img">
+            <img src="imgi_27_DIOR_PRESTIGE_NECTARS_NECTARS_2400x3000.jpg" alt="Dior Prestige" loading="lazy">
+          </div>
+          <div class="bestSellers-card__info">
+            <span class="bestSellers-card__brand">Dior</span>
+            <h3 class="bestSellers-card__name">Prestige Les Nectars</h3>
+            <span class="bestSellers-card__price">€180 – €320</span>
+          </div>
+        </div>
+        <div class="bestSellers-card">
+          <div class="bestSellers-card__img">
+            <img src="imgi_38_ROUGE_LUCKY_RED_26_P02G_RAL_MAT_ÉTOILE_2400x3000_V2.jpg" alt="Dior Rouge" loading="lazy">
+          </div>
+          <div class="bestSellers-card__info">
+            <span class="bestSellers-card__brand">Dior</span>
+            <h3 class="bestSellers-card__name">Rouge Dior Lucky Star</h3>
+            <span class="bestSellers-card__price">€28 – €42</span>
+          </div>
+        </div>
+        <div class="bestSellers-card">
+          <div class="bestSellers-card__img">
+            <img src="imgi_28_FL25_081025_3UP_ANR_REGIMEN_EYE_LIFT_SCULPT_ALL_GLOBAL_1080x1080.jpg" alt="Estée Lauder ANR" loading="lazy">
+          </div>
+          <div class="bestSellers-card__info">
+            <span class="bestSellers-card__brand">Estée Lauder</span>
+            <h3 class="bestSellers-card__name">Advanced Night Repair Set</h3>
+            <span class="bestSellers-card__price">€65 – €120</span>
+          </div>
+        </div>
+        <div class="bestSellers-card">
+          <div class="bestSellers-card__img">
+            <img src="imgi_17_Esprits_BA_2400x3000px.jpg" alt="Dior Bois d'Argent" loading="lazy">
+          </div>
+          <div class="bestSellers-card__info">
+            <span class="bestSellers-card__brand">Dior</span>
+            <h3 class="bestSellers-card__name">Bois d'Argent Esprit de Parfum</h3>
+            <span class="bestSellers-card__price">€195 – €350</span>
+          </div>
+        </div>
+        <div class="bestSellers-card">
+          <div class="bestSellers-card__img">
+            <img src="imgi_25_1498134_A25M208_RD_Instit_CHINE-ASPAC_THE_LUCK_LIPSTICK_JENNA_2400x3000.jpg" alt="Dior Lipstick" loading="lazy">
+          </div>
+          <div class="bestSellers-card__info">
+            <span class="bestSellers-card__brand">Dior</span>
+            <h3 class="bestSellers-card__name">Rouge Dior — The Luck Lipstick</h3>
+            <span class="bestSellers-card__price">€32 – €48</span>
+          </div>
+        </div>
+        <div class="bestSellers-card">
+          <div class="bestSellers-card__img">
+            <img src="imgi_49_1498140_A25M208_RD_MOOD_CHINE-ASPAC_THE_LUCK_LIPSTICK_SOLO_VELVET-808_2400x3000_V2.jpg" alt="Dior Velvet" loading="lazy">
+          </div>
+          <div class="bestSellers-card__info">
+            <span class="bestSellers-card__brand">Dior</span>
+            <h3 class="bestSellers-card__name">Rouge Dior Velvet 808</h3>
+            <span class="bestSellers-card__price">€30 – €45</span>
+          </div>
+        </div>
+        <div class="bestSellers-card">
+          <div class="bestSellers-card__img">
+            <img src="imgi_12_GLO515-US-Complexion_Hub-LP-mob-header-750x750.jpg" alt="Estée Lauder Foundation" loading="lazy">
+          </div>
+          <div class="bestSellers-card__info">
+            <span class="bestSellers-card__brand">Estée Lauder</span>
+            <h3 class="bestSellers-card__name">Double Wear Foundation</h3>
+            <span class="bestSellers-card__price">€28 – €42</span>
+          </div>
+        </div>
+        <div class="bestSellers-card">
+          <div class="bestSellers-card__img">
+            <img src="imgi_36_1498140_A25M208_RD_MOOD_CHINE-ASPAC_THE_LUCK_LIPSTICK_SOLO_VELVET-808_2400x3000_V2.jpg" alt="Dior Rouge Solo" loading="lazy">
+          </div>
+          <div class="bestSellers-card__info">
+            <span class="bestSellers-card__brand">Dior</span>
+            <h3 class="bestSellers-card__name">Rouge Dior Satin 999</h3>
+            <span class="bestSellers-card__price">€28 – €38</span>
+          </div>
+        </div>
+        <!-- Duplicate for seamless loop -->
+        <div class="bestSellers-card" aria-hidden="true">
+          <div class="bestSellers-card__img"><img src="imgi_27_DIOR_PRESTIGE_NECTARS_NECTARS_2400x3000.jpg" alt="" loading="lazy"></div>
+          <div class="bestSellers-card__info"><span class="bestSellers-card__brand">Dior</span><h3 class="bestSellers-card__name">Prestige Les Nectars</h3><span class="bestSellers-card__price">€180 – €320</span></div>
+        </div>
+        <div class="bestSellers-card" aria-hidden="true">
+          <div class="bestSellers-card__img"><img src="imgi_38_ROUGE_LUCKY_RED_26_P02G_RAL_MAT_ÉTOILE_2400x3000_V2.jpg" alt="" loading="lazy"></div>
+          <div class="bestSellers-card__info"><span class="bestSellers-card__brand">Dior</span><h3 class="bestSellers-card__name">Rouge Dior Lucky Star</h3><span class="bestSellers-card__price">€28 – €42</span></div>
+        </div>
+        <div class="bestSellers-card" aria-hidden="true">
+          <div class="bestSellers-card__img"><img src="imgi_28_FL25_081025_3UP_ANR_REGIMEN_EYE_LIFT_SCULPT_ALL_GLOBAL_1080x1080.jpg" alt="" loading="lazy"></div>
+          <div class="bestSellers-card__info"><span class="bestSellers-card__brand">Estée Lauder</span><h3 class="bestSellers-card__name">Advanced Night Repair Set</h3><span class="bestSellers-card__price">€65 – €120</span></div>
+        </div>
+        <div class="bestSellers-card" aria-hidden="true">
+          <div class="bestSellers-card__img"><img src="imgi_17_Esprits_BA_2400x3000px.jpg" alt="" loading="lazy"></div>
+          <div class="bestSellers-card__info"><span class="bestSellers-card__brand">Dior</span><h3 class="bestSellers-card__name">Bois d'Argent Esprit de Parfum</h3><span class="bestSellers-card__price">€195 – €350</span></div>
+        </div>
+        <div class="bestSellers-card" aria-hidden="true">
+          <div class="bestSellers-card__img"><img src="imgi_25_1498134_A25M208_RD_Instit_CHINE-ASPAC_THE_LUCK_LIPSTICK_JENNA_2400x3000.jpg" alt="" loading="lazy"></div>
+          <div class="bestSellers-card__info"><span class="bestSellers-card__brand">Dior</span><h3 class="bestSellers-card__name">Rouge Dior — The Luck Lipstick</h3><span class="bestSellers-card__price">€32 – €48</span></div>
+        </div>
+        <div class="bestSellers-card" aria-hidden="true">
+          <div class="bestSellers-card__img"><img src="imgi_49_1498140_A25M208_RD_MOOD_CHINE-ASPAC_THE_LUCK_LIPSTICK_SOLO_VELVET-808_2400x3000_V2.jpg" alt="" loading="lazy"></div>
+          <div class="bestSellers-card__info"><span class="bestSellers-card__brand">Dior</span><h3 class="bestSellers-card__name">Rouge Dior Velvet 808</h3><span class="bestSellers-card__price">€30 – €45</span></div>
+        </div>
+        <div class="bestSellers-card" aria-hidden="true">
+          <div class="bestSellers-card__img"><img src="imgi_12_GLO515-US-Complexion_Hub-LP-mob-header-750x750.jpg" alt="" loading="lazy"></div>
+          <div class="bestSellers-card__info"><span class="bestSellers-card__brand">Estée Lauder</span><h3 class="bestSellers-card__name">Double Wear Foundation</h3><span class="bestSellers-card__price">€28 – €42</span></div>
+        </div>
+        <div class="bestSellers-card" aria-hidden="true">
+          <div class="bestSellers-card__img"><img src="imgi_36_1498140_A25M208_RD_MOOD_CHINE-ASPAC_THE_LUCK_LIPSTICK_SOLO_VELVET-808_2400x3000_V2.jpg" alt="" loading="lazy"></div>
+          <div class="bestSellers-card__info"><span class="bestSellers-card__brand">Dior</span><h3 class="bestSellers-card__name">Rouge Dior Satin 999</h3><span class="bestSellers-card__price">€28 – €38</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 4. ADVANTAGES ========== -->
+    <section class="advantagesBlock">
+      <div class="advantages-content">
+
+        <div class="stats-panel">
+          <h2 class="advantages-title">Why Choose Us</h2>
+          <div class="stat-grid">
+            <div class="stat-big">
+              <span class="stat-number" data-count="50" data-suffix="+">0</span>
+              <span class="stat-label">Brands</span>
+            </div>
+            <div class="stat-big">
+              <span class="stat-number" data-count="3000" data-suffix="+">0</span>
+              <span class="stat-label">SKUs</span>
+            </div>
+            <div class="stat-big">
+              <span class="stat-number" data-count="500" data-suffix="+">0</span>
+              <span class="stat-label">Partners</span>
+            </div>
+            <div class="stat-big">
+              <span class="stat-number" data-count="8" data-suffix="">0</span>
+              <span class="stat-label">Years in Market</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="advantages-grid">
+          <div class="advantage-item">
+            <img class="advantage-item__bg" src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=600&q=70" alt="" loading="lazy">
+            <div class="advantage-item__lines"><div class="advantage-item__line" data-line="x"></div><div class="advantage-item__line" data-line="x"></div><div class="advantage-item__line" data-line="y"></div></div>
+            <h3 class="advantage-item__title">100% Authentic</h3>
+            <p class="advantage-item__desc">All products sourced through official authorized distribution channels with full traceability.</p>
+          </div>
+          <div class="advantage-item">
+            <img class="advantage-item__bg" src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=600&q=70" alt="" loading="lazy">
+            <div class="advantage-item__lines"><div class="advantage-item__line" data-line="x"></div><div class="advantage-item__line" data-line="x"></div><div class="advantage-item__line" data-line="y"></div></div>
+            <h3 class="advantage-item__title">Wholesale Pricing</h3>
+            <p class="advantage-item__desc">Competitive tiered pricing structure. Higher volumes unlock deeper discounts.</p>
+          </div>
+          <div class="advantage-item">
+            <img class="advantage-item__bg" src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=600&q=70" alt="" loading="lazy">
+            <div class="advantage-item__lines"><div class="advantage-item__line" data-line="x"></div><div class="advantage-item__line" data-line="x"></div><div class="advantage-item__line" data-line="y"></div></div>
+            <h3 class="advantage-item__title">Moscow Warehouse</h3>
+            <p class="advantage-item__desc">Local distribution center ensures 3-5 day delivery across all Russian regions.</p>
+          </div>
+          <div class="advantage-item">
+            <img class="advantage-item__bg" src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600&q=70" alt="" loading="lazy">
+            <div class="advantage-item__lines"><div class="advantage-item__line" data-line="x"></div><div class="advantage-item__line" data-line="x"></div><div class="advantage-item__line" data-line="y"></div></div>
+            <h3 class="advantage-item__title">Professional Support</h3>
+            <p class="advantage-item__desc">Dedicated bilingual account managers for seamless communication.</p>
+          </div>
+          <div class="advantage-item">
+            <img class="advantage-item__bg" src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600&q=70" alt="" loading="lazy">
+            <div class="advantage-item__lines"><div class="advantage-item__line" data-line="x"></div><div class="advantage-item__line" data-line="x"></div><div class="advantage-item__line" data-line="y"></div></div>
+            <h3 class="advantage-item__title">Flexible MOQ</h3>
+            <p class="advantage-item__desc">Low minimum order quantities let you test new products with minimal risk.</p>
+          </div>
+          <div class="advantage-item">
+            <img class="advantage-item__bg" src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=600&q=70" alt="" loading="lazy">
+            <div class="advantage-item__lines"><div class="advantage-item__line" data-line="x"></div><div class="advantage-item__line" data-line="x"></div><div class="advantage-item__line" data-line="y"></div></div>
+            <h3 class="advantage-item__title">Real-Time Inventory</h3>
+            <p class="advantage-item__desc">Live stock tracking system. Check availability before you order.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========== 4.5 TRUSTED BY ========== -->
+    <section class="trustedBy" data-bg="dark">
+      <!-- Background video -->
+      <div class="trustedBy-bg">
+        <video muted loop autoplay playsinline preload="auto" src="r-2.mp4"></video>
+        <div class="trustedBy-bg__overlay"></div>
+      </div>
+
+      <div class="trustedBy-content">
+        <!-- Left: title + partner list -->
+        <div class="trustedBy-left">
+          <h2 class="trustedBy-title">Trusted<br>By <span class="trustedBy-title__accent">500+</span><br>Partners</h2>
+          <div class="trustedBy-partners">
+            <a href="#" class="trustedBy-partner">
+              <span class="trustedBy-partner__name">Goldapple</span>
+              <span class="trustedBy-partner__arrow">&rarr;</span>
+            </a>
+            <a href="#" class="trustedBy-partner">
+              <span class="trustedBy-partner__name">Rive Gauche</span>
+              <span class="trustedBy-partner__arrow">&rarr;</span>
+            </a>
+            <a href="#" class="trustedBy-partner">
+              <span class="trustedBy-partner__name">L'Etoile</span>
+              <span class="trustedBy-partner__arrow">&rarr;</span>
+            </a>
+            <a href="#" class="trustedBy-partner">
+              <span class="trustedBy-partner__name">Wildberries</span>
+              <span class="trustedBy-partner__arrow">&rarr;</span>
+            </a>
+            <a href="#" class="trustedBy-partner">
+              <span class="trustedBy-partner__name">Ozon</span>
+              <span class="trustedBy-partner__arrow">&rarr;</span>
+            </a>
+            <a href="#" class="trustedBy-partner">
+              <span class="trustedBy-partner__name">Sephora RU</span>
+              <span class="trustedBy-partner__arrow">&rarr;</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: stat rings -->
+        <div class="trustedBy-right">
+          <div class="trustedBy-ring">
+            <svg class="ring-svg" viewBox="0 0 120 120">
+              <circle class="ring-bg" cx="60" cy="60" r="52" />
+              <circle class="ring-fill" cx="60" cy="60" r="52" data-percent="99.8" />
+            </svg>
+            <div class="ring-inner">
+              <span class="ring-value">99.8%</span>
+              <span class="ring-label">Authenticity</span>
+            </div>
+          </div>
+          <div class="trustedBy-ring">
+            <svg class="ring-svg" viewBox="0 0 120 120">
+              <circle class="ring-bg" cx="60" cy="60" r="52" />
+              <circle class="ring-fill" cx="60" cy="60" r="52" data-percent="92" />
+            </svg>
+            <div class="ring-inner">
+              <span class="ring-value">48h</span>
+              <span class="ring-label">Dispatch</span>
+            </div>
+          </div>
+          <div class="trustedBy-ring">
+            <svg class="ring-svg" viewBox="0 0 120 120">
+              <circle class="ring-bg" cx="60" cy="60" r="52" />
+              <circle class="ring-fill" cx="60" cy="60" r="52" data-percent="85" />
+            </svg>
+            <div class="ring-inner">
+              <span class="ring-value">12K+</span>
+              <span class="ring-label">Orders</span>
+            </div>
+          </div>
+          <div class="trustedBy-ring">
+            <svg class="ring-svg" viewBox="0 0 120 120">
+              <circle class="ring-bg" cx="60" cy="60" r="52" />
+              <circle class="ring-fill ring-fill--full" cx="60" cy="60" r="52" data-percent="100" />
+            </svg>
+            <div class="ring-inner">
+              <span class="ring-value">0</span>
+              <span class="ring-label">Counterfeit</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 5. COOPERATION PROCESS ========== -->
+    <section class="processBlock" data-bg="dark">
+      <div class="content">
+        <h2 class="process-title">How To Partner With Us</h2>
+        <div class="process-steps">
+          <div class="process-step">
+            <span class="process-step__number">01</span>
+            <h3 class="process-step__title">Register</h3>
+            <p class="process-step__desc">Submit your partnership application with business details and trade license.</p>
+          </div>
+          <div class="process-step__connector"></div>
+          <div class="process-step">
+            <span class="process-step__number">02</span>
+            <h3 class="process-step__title">Catalog</h3>
+            <p class="process-step__desc">Receive our complete product catalog with real-time wholesale pricing.</p>
+          </div>
+          <div class="process-step__connector"></div>
+          <div class="process-step">
+            <span class="process-step__number">03</span>
+            <h3 class="process-step__title">Order</h3>
+            <p class="process-step__desc">Select products and place orders. We accept bank transfer, card, and crypto.</p>
+          </div>
+          <div class="process-step__connector"></div>
+          <div class="process-step">
+            <span class="process-step__number">04</span>
+            <h3 class="process-step__title">Delivery</h3>
+            <p class="process-step__desc">Ships from our Moscow warehouse. Nationwide delivery in 3-5 business days.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 6. FEATURED PRODUCTS ========== -->
+    <section class="insightsBlock">
+      <div class="insights-content">
+
+        <div class="sticky-panel">
+          <div class="panel-insight">
+            <div class="insight-image">
+              <img src="imgi_25_1498134_A25M208_RD_Instit_CHINE-ASPAC_THE_LUCK_LIPSTICK_JENNA_2400x3000.jpg" alt="Dior Rouge Lipstick Collection" loading="lazy">
+            </div>
+            <div class="insight-content">
+              <p class="insight-date">New Arrival</p>
+              <h2 class="insight-title">Lancôme Advanced Génifique Collection — Spring 2026</h2>
+              <p class="insight-description">The complete Advanced Génifique range now available at exclusive wholesale pricing. Serums, eye creams, and gift sets.</p>
+              <a class="insight-button" href="#">View Details</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="sticky-articles">
+          <a class="insight-item" href="#">
+            <img class="insight-item__bg" src="imgi_35_ROUGE_DIOR_JAN26_THE_LUCK_LIPSTICK_9-16_15s_VA.jpg" alt="" loading="lazy">
+            <div class="item-lines"><div class="item-line" data-line="x"></div><div class="item-line" data-line="y"></div></div>
+            <div class="item-content">
+              <h2 class="item-title">Dior Addict Lip Maximizer — New Shades</h2>
+              <p class="item-date">March 2026</p>
+              <p class="item-description">6 new shades added to permanent collection. MOQ 24 units per shade.</p>
+            </div>
+          </a>
+          <a class="insight-item" href="#">
+            <img class="insight-item__bg" src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=600&q=70" alt="" loading="lazy">
+            <div class="item-lines"><div class="item-line" data-line="x"></div><div class="item-line" data-line="y"></div></div>
+            <div class="item-content">
+              <h2 class="item-title">Chanel N°5 L'Eau — Restocked</h2>
+              <p class="item-date">March 2026</p>
+              <p class="item-description">50ml and 100ml sizes back in stock. Limited allocation available.</p>
+            </div>
+          </a>
+          <a class="insight-item" href="#">
+            <img class="insight-item__bg" src="imgi_24_sc_glo483a_020226_hp_goat_takeover_4D-3-1366x1366.jpg" alt="" loading="lazy">
+            <div class="item-lines"><div class="item-line" data-line="x"></div><div class="item-line" data-line="y"></div></div>
+            <div class="item-content">
+              <h2 class="item-title">Estée Lauder Double Wear Foundation</h2>
+              <p class="item-date">February 2026</p>
+              <p class="item-description">Full shade range restocked. Top-selling foundation for retail partners.</p>
+            </div>
+          </a>
+          <a class="insight-item" href="#">
+            <img class="insight-item__bg" src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=600&q=70" alt="" loading="lazy">
+            <div class="item-lines"><div class="item-line" data-line="x"></div><div class="item-line" data-line="y"></div></div>
+            <div class="item-content">
+              <h2 class="item-title">YSL Libre Eau de Parfum</h2>
+              <p class="item-date">February 2026</p>
+              <p class="item-description">30ml, 50ml, and 90ml available. Strong sell-through reported by partners.</p>
+            </div>
+          </a>
+          <a class="insight-item" href="#">
+            <img class="insight-item__bg" src="imgi_17_Esprits_BA_2400x3000px.jpg" alt="" loading="lazy">
+            <div class="item-lines"><div class="item-line" data-line="x"></div><div class="item-line" data-line="y"></div></div>
+            <div class="item-content">
+              <h2 class="item-title">Tom Ford Private Blend Collection</h2>
+              <p class="item-date">January 2026</p>
+              <p class="item-description">Oud Wood, Tobacco Vanille, and Lost Cherry in stock. Gift-ready packaging.</p>
+            </div>
+          </a>
+          <a class="insight-item" href="#">
+            <img class="insight-item__bg" src="https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?w=600&q=70" alt="" loading="lazy">
+            <div class="item-lines"><div class="item-line" data-line="x"></div><div class="item-line" data-line="y"></div></div>
+            <div class="item-content">
+              <h2 class="item-title">Gucci Flora Gorgeous Gardenia</h2>
+              <p class="item-date">January 2026</p>
+              <p class="item-description">Full size and travel size available. High demand across all regions.</p>
+            </div>
+          </a>
+          <a class="insight-item" href="#">
+            <img class="insight-item__bg" src="imgi_49_1498140_A25M208_RD_MOOD_CHINE-ASPAC_THE_LUCK_LIPSTICK_SOLO_VELVET-808_2400x3000_V2.jpg" alt="" loading="lazy">
+            <div class="item-lines"><div class="item-line" data-line="x"></div><div class="item-line" data-line="y"></div></div>
+            <div class="item-content">
+              <h2 class="item-title">Armani Sì Passione — Holiday Sets</h2>
+              <p class="item-date">December 2025</p>
+              <p class="item-description">Limited holiday gift sets still available. Includes EDP + body lotion.</p>
+            </div>
+          </a>
+          <a class="insight-item" href="#">
+            <img class="insight-item__bg" src="imgi_23_DiorShow26_Model_Deva-5C_2400x3000.jpg" alt="" loading="lazy">
+            <div class="item-lines"><div class="item-line" data-line="x"></div><div class="item-line" data-line="y"></div></div>
+            <div class="item-content">
+              <h2 class="item-title">Givenchy L'Interdit Collection</h2>
+              <p class="item-date">December 2025</p>
+              <p class="item-description">EDP, EDT, and Rouge editions. Complete collection for boutique displays.</p>
+            </div>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========== 7. CTA / CONTACT ========== -->
+    <section class="contact-form" id="contact">
+      <div class="content">
+        <div>
+          <h2 class="form-title">
+            <span>Ready to Partner </span>
+            <span>With</span><span class="-slash">/</span><span>Us?</span>
+          </h2>
+
+          <form class="form-container" method="POST" name="Contact form">
+            <div class="email-item">
+              <div class="email-content">
+                <svg role="presentation" class="icon left-paren"><use href="#left-parenthesis"></use></svg>
+                <div class="form-item">
+                  <label for="email_contact-form">Enter your email</label>
+                  <input class="form-email" placeholder="Enter your email" id="email_contact-form" type="email" name="email_contact-form" required>
+                </div>
+                <svg role="presentation" class="icon right-paren"><use href="#right-parenthesis"></use></svg>
+              </div>
+              <button class="email-button" type="button">Continue</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="contact-info">
+          <div class="border-top"></div>
+          <p class="info-label">Get in touch<br>to learn more.</p>
+          <div class="info-block">
+            <div class="info-item">
+              <p class="info-item-label">Telegram</p>
+              <p class="info-item-value">@luxebeauty</p>
+            </div>
+            <div class="info-item">
+              <p class="info-item-label">WhatsApp</p>
+              <p class="info-item-value">+7 495 123 4567</p>
+            </div>
+          </div>
+          <div class="info-block">
+            <div class="info-item">
+              <p class="info-item-label">Email</p>
+              <a class="info-item-value" href="mailto:info@luxebeauty.ru">info@luxebeauty.ru</a>
+            </div>
+            <div class="info-item">
+              <p class="info-item-label">Address</p>
+              <p class="info-item-value">Moscow, Russia</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="content">
+      <div class="newsletter-form">
+        <div class="newsletter">
+          <form method="POST" name="Newsletter">
+            <label class="form-label" for="email_newsletter">Sign up for updates</label>
+            <div class="input-row">
+              <input placeholder="Enter your email address" id="email_newsletter" type="email" name="email_newsletter" required>
+              <button class="form-submit" type="button">Subscribe</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-block">
+        <div class="block-content block-1">
+          <a href="index.html" class="footer-logo">
+            Luxe<span class="logo-slash">/</span>Beauty
+          </a>
+          <ul class="footer-nav">
+            <li class="nav-item">
+              <h4 class="submenu-title">Categories<sup>5</sup></h4>
+              <ul class="submenu-list">
+                <li class="submenu-item"><a class="item-link" href="#"><span>Skincare</span></a></li>
+                <li class="submenu-item"><a class="item-link" href="#"><span>Skincare Sets</span></a></li>
+                <li class="submenu-item"><a class="item-link" href="#"><span>Lipstick</span><span class="-slash">/</span><span>Lip Gloss</span></a></li>
+                <li class="submenu-item"><a class="item-link" href="#"><span>Fragrance</span></a></li>
+                <li class="submenu-item"><a class="item-link" href="#"><span>Color Cosmetics</span></a></li>
+              </ul>
+            </li>
+          </ul>
+          <ul class="footer-nav">
+            <li class="nav-item">
+              <h4 class="submenu-title">About<sup>2</sup></h4>
+              <ul class="submenu-list">
+                <li class="submenu-item"><a class="item-link" href="#"><span>Company</span></a></li>
+                <li class="submenu-item"><a class="item-link" href="#"><span>Partners</span></a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a href="#contact" class="item-link"><span>Contact</span></a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="block-content block-2">
+          <div class="block-item">
+            <p>Premium Wholesale<br>Beauty Distribution</p>
+          </div>
+          <div class="block-item">
+            <p>LuxeBeauty HQ<br>Moscow, Russia</p>
+          </div>
+        </div>
+
+        <div class="footer-copy copy-1">
+          <p class="copy-item">&copy;2026 LuxeBeauty Trading Co.</p>
+          <a href="#" class="copy-item">Privacy Policy</a>
+          <a href="#" class="copy-item">Terms of Use</a>
+        </div>
+
+        <div class="footer-title">
+          <svg fill="none" viewBox="0 0 1280 180" preserveAspectRatio="xMinYMin meet" style="width:100%;height:auto;display:block">
+            <text x="0" y="160" fill="#C8A96E" font-family="Inter, arial, sans-serif" font-weight="500" font-size="200" letter-spacing="-8">LUXEBEAUTY</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="footer-copy copy-2">
+        <p class="copy-item">&copy;2026 LuxeBeauty Trading Co.</p>
+        <a href="#" class="copy-item">Privacy Policy</a>
+        <a href="#" class="copy-item">Terms of Use</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts/common.js"></script>
+  <script src="scripts/home.js"></script>
+</body>
+</html>
